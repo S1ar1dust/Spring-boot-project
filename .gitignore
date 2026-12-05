@@ -1,0 +1,10 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.idea/
+*.iml
+.vscode/
+node_modules/
+dist/
+*.log
+.DS_Store
+.vs
